@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact – Ron Rustemi</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="logo">Ron Rustemi</a>
+  <ul class="nav-links" id="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="projects.html">Projects</a></li>
+    <li><a href="skills.html">Skills</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+
+<main class="page">
+  <span class="page-label">// contact</span>
+  <h1>Get In Touch</h1>
+
+  <hr />
+
+  <div class="contact-info">
+    <div class="contact-row">
+      <span class="cl">Email</span>
+      <a href="mailto:ronrustemii@gmail.com">ronrustemii@gmail.com</a>
+    </div>
+    <div class="contact-row">
+      <span class="cl">Phone</span>
+      <span>+389 76 716 383</span>
+    </div>
+    <div class="contact-row">
+      <span class="cl">Location</span>
+      <span>Tetovo, North Macedonia</span>
+    </div>
+    <div class="contact-row">
+      <span class="cl">GitHub</span>
+      <a href="https://github.com/ronrustemi123" target="_blank">github.com/ronrustemi123</a>
+    </div>
+    <div class="contact-row">
+      <span class="cl">LinkedIn</span>
+      <a href="https://www.linkedin.com/in/ronrustemi" target="_blank">linkedin.com/in/ronrustemi</a>
+    </div>
+  </div>
+
+  <div id="form-success" class="form-success">
+    Message sent — I'll get back to you soon.
+  </div>
+
+  <div class="form" id="contact-form">
+    <div>
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" placeholder="Your name" />
+      <span class="form-error" id="name-error"></span>
+    </div>
+    <div>
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="your@email.com" />
+      <span class="form-error" id="email-error"></span>
+    </div>
+    <div>
+      <label for="subject">Subject</label>
+      <input type="text" id="subject" name="subject" placeholder="What's this about?" />
+    </div>
+    <div>
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="5" placeholder="Your message..."></textarea>
+      <span class="form-error" id="message-error"></span>
+    </div>
+    <button type="submit" class="btn-submit"
+      onclick="document.getElementById('contact-form').dispatchEvent(new Event('submit'))">
+      Send Message
+    </button>
+  </div>
+</main>
+
+<footer>
+  <p>Ron Rustemi · Tetovo, North Macedonia</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
